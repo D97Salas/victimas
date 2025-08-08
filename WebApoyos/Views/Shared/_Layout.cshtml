@@ -1,0 +1,97 @@
+﻿<!DOCTYPE html>
+<html lang="es-co">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - ApoyosApp</title>
+@*     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" /> *@
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.css" asp-append-version="true"/>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/lib/font-awesome/css/all.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/WebApoyos.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/select2.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/AccesoNoAutorizado.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="menuppal">
+            <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light border-bottom box-shadow md-3">
+                <div class="container-fluid">
+                    <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">ApoyosApp</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                        <ul class="navbar-nav flex-grow-1">
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" asp-area="" asp-controller="Solicitudes" asp-action="Index">Solicitudes</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" asp-area="" asp-controller="Discapacitados" asp-action="Index">Personas Apoyo</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" asp-area="" asp-controller="Cuidadores" asp-action="Index">Cuidadores</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-dark" href="#" id="navbarDarkDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Parámetros Generales
+                                </a>
+
+                                <ul class="dropdown-menu dropdown-menu-light menuppal" aria-labelledby="navbarLightDropdownMenuLink">
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="Actividades" asp-action="Index">Actividades</a></li>
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="Barrios" asp-action="Index">Barrios</a></li>
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="CertificadosDiscapacidad" asp-action="Index">Certificados Discapacidad</a></li>
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="Comunas" asp-action="Index">Comunas</a></li>
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="EnfoquesEtnicos" asp-action="Index">Enfoques Étnicos</a></li>
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="EnfoquesTransversales" asp-action="Index">Enfoques Transversales</a></li>
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="Epss" asp-action="Index">EPS</a></li>
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="Escolaridades" asp-action="Index">Escolaridades</a></li>
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="EstadosSolicitudes" asp-action="Index">Estados Solicitud</a></li>
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="Etarios" asp-action="Index">Etarios</a></li>
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="Generos" asp-action="Index">Géneros</a></li>
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="Parentescos" asp-action="Index">Parentescos</a></li>
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="ProductosApoyos" asp-action="Index">Productos Apoyo</a></li>
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="Regimenes" asp-action="Index">Regímenes</a></li>
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="Sisbens" asp-action="Index">Sisben</a></li>
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="TiposDiscapacidades" asp-action="Index">Tipos Discapacidad</a></li>
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="TiposDocumentos" asp-action="Index">Tipos Documento</a></li>
+                                </ul>
+                              
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-dark" href="#" id="navbarDarkDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Usuarios
+                                </a>
+
+                                <ul class="dropdown-menu dropdown-menu-light menuppal" aria-labelledby="navbarLightDropdownMenuLink">
+                                    <li><a class="dropdown-item" asp-area="" asp-controller="Usuarios" asp-action="Index">Adm/Usuarios</a></li>
+                                </ul>
+                            </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Usuarios" asp-action="CambiarContrasenia">Cambiar Contraseña</a>
+                        </li>
+                        </ul>
+                    <partial name="_LinksLogin" />
+                    </div>
+                </div>
+            </nav>      
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted footerOne">
+        <div class="container form-text text-center">
+            &copy; 2024 - ApoyosApp - SECRETARÍA DE GESTIÓN SOCIAL Y PARTICIPACIÓN CIUDADANA
+        </div>      
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    <script src="~/js/select2.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

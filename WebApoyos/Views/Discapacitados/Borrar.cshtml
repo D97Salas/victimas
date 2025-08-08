@@ -1,0 +1,191 @@
+﻿@using WebApoyos.Models.Entities;
+
+@model Discapacitado
+
+@{
+    ViewData["Title"] = "Borrar Persona Apoyo";
+}
+
+<h1>Borrar Persona Apoyo</h1>
+<h5 class="mb-3">
+    ¿Está seguro de borrar el registro?
+</h5>
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<div class="text-danger">@Html.ValidationMessage("ErrorBorrarRegistrosAsociados")</div>
+<div class="text-danger">@Html.ValidationMessage("ErrorInterno")</div>
+
+<form asp-controller="Discapacitados" asp-action="BorrarDiscapacitado">
+    <input type="hidden" asp-for="Id_discapacitado" />
+    <div class="GruposForm">
+        <div class="form-text mb-1">
+            <strong>Datos principales</strong>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <label asp-for="Primer_nombre" class="col form-label"></label>
+                <input type="text" asp-for="Primer_nombre" class="form-control col" disabled />
+                <span asp-validation-for="Primer_nombre" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Segundo_nombre" class="col form-label"></label>
+                <input type="text" asp-for="Segundo_nombre" class="form-control col" disabled />
+                <span asp-validation-for="Segundo_nombre" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Primer_apellido" class="col form-label"></label>
+                <input type="text" asp-for="Primer_apellido" class="form-control col" disabled />
+                <span asp-validation-for="Primer_apellido" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Segundo_apellido" class="col form-label"></label>
+                <input type="text" asp-for="Segundo_apellido" class="form-control col" disabled />
+                <span asp-validation-for="Segundo_apellido" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <label asp-for="Tpdoc_desc_corta" class="col form-label"></label>
+                <input type="text" asp-for="Tpdoc_desc_corta" class="form-control col" disabled />
+                <span asp-validation-for="Tpdoc_desc_corta" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Numero_documento" class="col form-label"></label>
+                <input type="text" asp-for="Numero_documento" class="form-control col" disabled />
+                <span asp-validation-for="Numero_documento" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Fecha_nacimiento" class="col form-label"></label>
+                <input type="date" asp-for="Fecha_nacimiento" class="form-control col" disabled />
+                <span asp-validation-for="Fecha_nacimiento" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Genero_desc" class="col form-label"></label>
+                <input type="text" asp-for="Genero_desc" class="form-control col" disabled />
+                <span asp-validation-for="Genero_desc" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <label asp-for="Etario_desc" class="col form-label"></label>
+                <input type="text" asp-for="Etario_desc" class="form-control col" disabled />
+                <span asp-validation-for="Etario_desc" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Escolaridad_desc" class="col form-label"></label>
+                <input type="text" asp-for="Escolaridad_desc" class="form-control col" disabled />
+                <span asp-validation-for="Escolaridad_desc" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Tpdisc_desc" class="col form-label"></label>
+                <input type="text" asp-for="Tpdisc_desc" class="form-control col" disabled />
+                <span asp-validation-for="Tpdisc_desc" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Certificado_desc" class="col form-label"></label>
+                <input type="text" asp-for="Certificado_desc" class="form-control col" disabled />
+                <span asp-validation-for="Certificado_desc" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-12 mb-3">
+                <label asp-for="Diagnostico" class="col form-label"></label>
+                <textarea asp-for="Diagnostico" class="form-control col-12" rows="5" disabled></textarea>
+                <span asp-validation-for="Diagnostico" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="GruposForm">
+            <div class="form-text mb-1">
+                <strong>Datos de ubicación</strong>
+            </div>
+            <div class="row">
+                <div class="col-md-3 mb-3">
+                    <label asp-for="Direccion" class="col form-label"></label>
+                    <input type="text" asp-for="Direccion" class="form-control col" disabled />
+                    <span asp-validation-for="Direccion" class="text-danger"></span>
+                </div>
+                <div class="col-md-2 mb-3">
+                    <label asp-for="Numero_celular" class="col form-label"></label>
+                    <input type="text" asp-for="Numero_celular" class="form-control col" disabled />
+                    <span asp-validation-for="Numero_celular" class="text-danger"></span>
+                </div>
+                <div class="col-md-2 mb-3">
+                    <label asp-for="Numero_fijo" class="col form-label"></label>
+                    <input type="text" asp-for="Numero_fijo" class="form-control col" disabled />
+                    <span asp-validation-for="Numero_fijo" class="text-danger"></span>
+                </div>
+                <div class="col-md-5 mb-3">
+                    <label asp-for="Email" class="col form-label"></label>
+                    <input type="email" asp-for="Email" class="form-control col" disabled />
+                    <span asp-validation-for="Email" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-3 mb-3">
+                    <label asp-for="Zona_desc" class="col form-label"></label>
+                    <input type="text" asp-for="Zona_desc" class="form-control col" disabled />
+                    <span asp-validation-for="Zona_desc" class="text-danger"></span>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <label asp-for="Comuna_desc" class="col form-label"></label>
+                    <input type="text" asp-for="Comuna_desc" class="form-control col" disabled />
+                    <span asp-validation-for="Comuna_desc" class="text-danger"></span>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <label asp-for="Barrio_desc" class="col form-label"></label>
+                    <input type="text" asp-for="Barrio_desc" class="form-control col" disabled />
+                    <span asp-validation-for="Barrio_desc" class="text-danger"></span>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <label asp-for="Vereda_desc" class="col form-label"></label>
+                    <input type="text" asp-for="Vereda_desc" class="form-control col" disabled />
+                    <span asp-validation-for="Vereda_desc" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="GruposForm">
+            <div class="form-text mb-1">
+                <strong>Otros datos de caracterización</strong>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <label asp-for="Eps_desc" class="col form-label"></label>
+                    <input type="text" asp-for="Eps_desc" class="form-control col" disabled />
+                    <span asp-validation-for="Eps_desc" class="text-danger"></span>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <label asp-for="Regimen_desc" class="col form-label"></label>
+                    <input type="text" asp-for="Regimen_desc" class="form-control col" disabled />
+                    <span asp-validation-for="Regimen_desc" class="text-danger"></span>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <label asp-for="Sisben_desc" class="col form-label"></label>
+                    <input type="text" asp-for="Sisben_desc" class="form-control col" disabled />
+                    <span asp-validation-for="Sisben_desc" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <label asp-for="Actividad_desc" class="col form-label"></label>
+                    <input type="text" asp-for="Actividad_desc" class="form-control col" disabled />
+                    <span asp-validation-for="Actividad_desc" class="text-danger"></span>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <label asp-for="Enfoquetransversal_desc" class="col form-label"></label>
+                    <input type="text" asp-for="Enfoquetransversal_desc" class="form-control col" disabled />
+                    <span asp-validation-for="Enfoquetransversal_desc" class="text-danger"></span>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <label asp-for="Enfoqueetnico_desc" class="col form-label"></label>
+                    <input type="text" asp-for="Enfoqueetnico_desc" class="form-control col" disabled />
+                    <span asp-validation-for="Enfoqueetnico_desc" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br />
+
+    <button type="submit" class="btn btn-danger btn-sm">Borrar</button>
+    <span>|</span>
+    <a class="btn btn-secondary btn-sm" asp-action="Index">Cancelar</a>
+</form>

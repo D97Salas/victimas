@@ -1,0 +1,134 @@
+﻿@using WebApoyos.Models
+
+@model UsuarioCreacionViewModel
+
+@{
+    ViewData["Title"] = "Crear Usuario";
+}
+
+<h1>Crear Usuario</h1>
+<h5 class="mb-3">
+    Los Usuarios tienen acceso al aplicativo y pueden adelantar procesos de registro y mantenimiento en las diversas opciones
+    del Sistema.
+</h5>
+
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+<form asp-controller="Usuarios" asp-action="Crear">
+    <div class="GruposForm">
+        <div class="form-text mb-1">
+            <strong>Datos principales - Usuario</strong>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <label asp-for="Primer_nombre" class="col form-label"></label>
+                <input type="text" asp-for="Primer_nombre" class="form-control col" />
+                <span asp-validation-for="Primer_nombre" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Segundo_nombre" class="col form-label"></label>
+                <input type="text" asp-for="Segundo_nombre" class="form-control col" />
+                <span asp-validation-for="Segundo_nombre" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Primer_apellido" class="col form-label"></label>
+                <input type="text" asp-for="Primer_apellido" class="form-control col" />
+                <span asp-validation-for="Primer_apellido" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Segundo_apellido" class="col form-label"></label>
+                <input type="text" asp-for="Segundo_apellido" class="form-control col" />
+                <span asp-validation-for="Segundo_apellido" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <div>
+                    <label asp-for="Id_tipodocumento" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_tipodocumento" asp-items="Model.TiposDocumentos" class="form-select"></select>
+                    <span asp-validation-for="Id_tipodocumento" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Numero_documento" class="col form-label"></label>
+                <input type="text" asp-for="Numero_documento" class="form-control col" />
+                <span asp-validation-for="Numero_documento" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Numero_celular" class="col form-label"></label>
+                <input type="text" asp-for="Numero_celular" class="form-control col" />
+                <span asp-validation-for="Numero_celular" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Numero_fijo" class="col form-label"></label>
+                <input type="text" asp-for="Numero_fijo" class="form-control col" />
+                <span asp-validation-for="Numero_fijo" class="text-danger"></span>
+            </div>
+        </div>
+    </div>
+    <div class="GruposForm">
+        <div class="form-text mb-1">
+            <strong>Datos de acceso(Login) - Usuario</strong>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <div>
+                    <label asp-for="Id_rol" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_rol" asp-items="Model.Roles" class="form-select"></select>
+                    <span asp-validation-for="Id_rol" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-3">
+                <label asp-for="Email" class="col form-label"></label>
+                <input type="email" asp-for="Email" class="form-control col" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Nombre_usuario" class="col form-label"></label>
+                <input type="text" asp-for="Nombre_usuario" class="form-control col" />
+                <span asp-validation-for="Nombre_usuario" class="text-danger"></span>
+            </div>
+            <div class="col-md-2 mb-3">
+                <label asp-for="Contrasenia" class="col form-label"></label>
+                <input asp-for="Contrasenia" class="form-control col" />
+                <span asp-validation-for="Contrasenia" class="text-danger"></span>
+            </div>
+        </div>
+    </div>
+
+    <br />
+
+    <button type="submit" class="btn btn-primary btn-sm">Enviar</button>
+    <a class="btn btn-secondary btn-sm" asp-action="Index">Cancelar</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script type="text/javascript">
+        $(document).ready(
+            function () {
+                $('#Numero_celular').keypress(function (tecla) {
+                    if (tecla.charCode < 48 || tecla.charCode > 57) {
+                        return false;
+                    }
+                });
+            });
+    </script>
+
+    <script type="text/javascript">
+        $(document).ready(
+            function () {
+                $('#Numero_fijo').keypress(function (tecla) {
+                    if (tecla.charCode < 48 || tecla.charCode > 57) {
+                        return false;
+                    }
+                });
+            });
+    </script>
+}

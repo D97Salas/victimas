@@ -1,0 +1,123 @@
+﻿@using WebApoyos.Models.Entities;
+
+@model Cuidador
+
+@{
+    ViewData["Title"] = "Inactivar Cuidador";
+}
+
+<h1>Inactivar Cuidador</h1>
+<h3 class="mb-3 eliminaRegistro">Está seguro que desea Activar o Inactivar el registro: </h3>
+<div class="text-danger">@Html.ValidationMessage("ErrorInactivar")</div>
+
+<form asp-controller="Cuidadores" asp-action="InactivarCuidador">
+    <input type="hidden" asp-for="Id_cuidador" />
+    <div class="GruposForm">
+        <div class="form-text mb-1">
+            <strong>Datos principales - Cuidador</strong>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <label asp-for="Primer_nombre" class="col form-label"></label>
+                <input type="text" asp-for="Primer_nombre" class="form-control col" disabled />
+                <span asp-validation-for="Primer_nombre" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Segundo_nombre" class="col form-label"></label>
+                <input type="text" asp-for="Segundo_nombre" class="form-control col" disabled />
+                <span asp-validation-for="Segundo_nombre" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Primer_apellido" class="col form-label"></label>
+                <input type="text" asp-for="Primer_apellido" class="form-control col" disabled />
+                <span asp-validation-for="Primer_apellido" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Segundo_apellido" class="col form-label"></label>
+                <input type="text" asp-for="Segundo_apellido" class="form-control col" disabled />
+                <span asp-validation-for="Segundo_apellido" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-9 mb-3">
+                <label asp-for="Nombre_completo" class="col form-label"></label>
+                <input type="text" asp-for="Nombre_completo" class="form-control col" disabled />
+                <span asp-validation-for="Nombre_completo" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Abreviatura_tpdocumento" class="col form-label"></label>
+                <input type="text" asp-for="Abreviatura_tpdocumento" class="form-control col" disabled />
+                <span asp-validation-for="Abreviatura_tpdocumento" class="text-danger"></span>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <label asp-for="Nombre_tpdocumento" class="col form-label"></label>
+                <input type="text" asp-for="Nombre_tpdocumento" class="form-control col" disabled />
+                <span asp-validation-for="Nombre_tpdocumento" class="text-danger"></span>
+            </div>
+            <div class="col-md-4 mb-3">
+                <label asp-for="Numero_documento" class="col form-label"></label>
+                <input type="text" asp-for="Numero_documento" class="form-control col" disabled />
+                <span asp-validation-for="Numero_documento" class="text-danger"></span>
+            </div>
+            <div class="col-md-4 mb-3">
+                <label asp-for="Fecha_nacimiento" class="col form-label"></label>
+                <input type="date" asp-for="Fecha_nacimiento" class="form-control col" disabled />
+                <span asp-validation-for="Fecha_nacimiento" class="text-danger"></span>
+            </div>
+        </div>
+    </div>
+    <div class="GruposForm">
+        <div class="form-text mb-1">
+            <strong>Datos de ubicación - Cuidador</strong>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <label asp-for="Numero_celular" class="col form-label"></label>
+                <input type="text" asp-for="Numero_celular" class="form-control col" disabled />
+                <span asp-validation-for="Numero_celular" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Numero_fijo" class="col form-label"></label>
+                <input type="text" asp-for="Numero_fijo" class="form-control col" disabled />
+                <span asp-validation-for="Numero_fijo" class="text-danger"></span>
+            </div>
+            <div class="col-md-6 mb-3">
+                <label asp-for="Email" class="col form-label"></label>
+                <input type="email" asp-for="Email" class="form-control col" disabled />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="GruposForm">
+        <div class="form-text mb-1">
+            <strong>Otros datos de caracterización - Cuidador</strong>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <label asp-for="Actividad" class="col form-label"></label>
+                <input type="text" asp-for="Actividad" class="form-control col" disabled />
+                <span asp-validation-for="Actividad" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Enfoque_transversal" class="col form-label"></label>
+                <input type="text" asp-for="Enfoque_transversal" class="form-control col" disabled />
+                <span asp-validation-for="Enfoque_transversal" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Enfoque_etnico" class="col form-label"></label>
+                <input type="text" asp-for="Enfoque_etnico" class="form-control col" disabled />
+                <span asp-validation-for="Enfoque_etnico" class="text-danger"></span>
+            </div>
+        </div>
+    </div>
+
+    <br />
+    <button type="submit" class="btn btn-danger btn-sm">Activar/Inactivar</button>
+    @* <a class="btn btn-primary btn-sm" asp-action="InactivarCuidador" asp-route-id="@Model.Id_cuidador">Activar/Inactivar</a> *@
+    <span>|</span>
+    <a class="btn btn-secondary btn-sm" asp-action="Index">Cancelar</a>
+</form>

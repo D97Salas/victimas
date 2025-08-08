@@ -1,0 +1,96 @@
+﻿@using WebApoyos.Models.Entities;
+
+@model Usuario
+
+@{
+    ViewData["Title"] = "Borrar Usuario";
+}
+
+<h1>Borrar Usuario</h1>
+<h5 class="mb-3">
+    ¿Está seguro de borrar el registro?
+</h5>
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<div class="text-danger">@Html.ValidationMessage("ErrorBorrarRegistrosAsociados")</div>
+<div class="text-danger">@Html.ValidationMessage("ErrorInterno")</div>
+
+<form asp-controller="Usuarios" asp-action="BorrarUsuario">
+    <input type="hidden" asp-for="Id_usuario" />
+    <div class="GruposForm">
+        <div class="form-text mb-1">
+            <strong>Datos principales - Usuario</strong>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <label asp-for="Primer_nombre" class="col form-label"></label>
+                <input type="text" asp-for="Primer_nombre" class="form-control col" disabled />
+                <span asp-validation-for="Primer_nombre" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Segundo_nombre" class="col form-label"></label>
+                <input type="text" asp-for="Segundo_nombre" class="form-control col" disabled />
+                <span asp-validation-for="Segundo_nombre" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Primer_apellido" class="col form-label"></label>
+                <input type="text" asp-for="Primer_apellido" class="form-control col" disabled />
+                <span asp-validation-for="Primer_apellido" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Segundo_apellido" class="col form-label"></label>
+                <input type="text" asp-for="Segundo_apellido" class="form-control col" disabled />
+                <span asp-validation-for="Segundo_apellido" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <label asp-for="Abreviatura_tpdocumento" class="col form-label"></label>
+                <input type="text" asp-for="Abreviatura_tpdocumento" class="form-control col" disabled />
+                <span asp-validation-for="Abreviatura_tpdocumento" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Numero_documento" class="col form-label"></label>
+                <input type="text" asp-for="Numero_documento" class="form-control col" disabled />
+                <span asp-validation-for="Numero_documento" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Numero_celular" class="col form-label"></label>
+                <input type="text" asp-for="Numero_celular" class="form-control col" disabled />
+                <span asp-validation-for="Numero_celular" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Numero_fijo" class="col form-label"></label>
+                <input type="text" asp-for="Numero_fijo" class="form-control col" disabled />
+                <span asp-validation-for="Numero_fijo" class="text-danger"></span>
+            </div>
+        </div>
+    </div>
+    <div class="GruposForm">
+        <div class="form-text mb-1">
+            <strong>Datos de acceso(Login) - Usuario</strong>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <label asp-for="Rol_usuario" class="col form-label"></label>
+                <input type="text" asp-for="Rol_usuario" class="form-control col" disabled />
+                <span asp-validation-for="Rol_usuario" class="text-danger"></span>
+            </div>
+            <div class="col-md-5 mb-3">
+                <label asp-for="Email" class="col form-label"></label>
+                <input type="email" asp-for="Email" class="form-control col" disabled />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+            <div class="col-md-4 mb-3">
+                <label asp-for="Nombre_usuario" class="col form-label"></label>
+                <input type="text" asp-for="Nombre_usuario" class="form-control col" disabled />
+                <span asp-validation-for="Nombre_usuario" class="text-danger"></span>
+            </div>
+        </div>
+    </div>
+
+    <br />
+
+    <button type="submit" class="btn btn-danger btn-sm">Borrar</button>
+    <span>|</span>
+    <a class="btn btn-secondary btn-sm" asp-action="Index">Cancelar</a>
+</form>

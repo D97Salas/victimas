@@ -1,0 +1,28 @@
+﻿@using WebApoyos.Models.Entities;
+
+@model Actividad
+
+@{
+    ViewData["Title"] = "Detalles Actividad";
+}
+
+<h1>Detalles Actividad: <strong>@Model.Descripcion</strong></h1>
+
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+<form asp-controller="Actividades" asp-action="Editar">
+    <input type="hidden" asp-for="Id_Actividad" />
+    <div class="form-floating mb-3">
+        <input type="text" asp-for="Descripcion" class="form-control col-3" placeholder="Descripción" disabled />
+        <label asp-for="Descripcion" class="form-label"></label>
+        <span asp-validation-for="Descripcion" class="text-danger"></span>
+    </div>
+
+    <a class="btn btn-primary btn-sm" asp-action="Editar" asp-route-id="@Model.Id_Actividad">Editar</a>
+    <span>|</span>
+    <a class="btn btn-secondary btn-sm" asp-action="Index">Cancelar</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

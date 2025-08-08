@@ -1,0 +1,38 @@
+﻿<!DOCTYPE html>
+<html lang="es-co">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - ApoyosApp</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/site2.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/lib/font-awesome/css/all.css" />
+    <link rel="stylesheet" href="~/WebApoyos.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/select2.css" asp-append-version="true" />
+</head>
+<body>
+    <div class="grid-container">
+        <header class="menuppal item1">
+            <h1 style="text-align:center; color:#0871b7">Sistema de Información Gestión de Apoyos</h1>
+
+        </header>
+        <div class="container item2">
+            <main role="main" class="pb-3">
+                @RenderBody()
+            </main>
+        </div>
+
+        <footer class="border-top footer text-muted footerOne item3">
+            <div class="text-center">
+                &copy; 2024 - ApoyosApp - SECRETARÍA DE GESTIÓN SOCIAL Y PARTICIPACIÓN CIUDADANA
+            </div>
+        </footer>
+    </div>
+    
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    <script src="~/js/select2.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

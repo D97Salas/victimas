@@ -1,0 +1,94 @@
+﻿@using WebApoyos.Models.Entities;
+
+@model Solicitud
+
+@{
+    ViewData["Title"] = "Borrar Solicitud";
+}
+
+<h1>Borrar Solicitud</h1>
+<h5 class="mb-3">
+    ¿Está seguro de borrar el registro?
+</h5>
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<div class="text-danger">@Html.ValidationMessage("ErrorBorrarRegistrosAsociados")</div>
+<div class="text-danger">@Html.ValidationMessage("ErrorInterno")</div>
+
+<form asp-controller="Solicitudes" asp-action="BorrarSolicitud">
+    <input type="hidden" asp-for="Id_solicitud" />
+    <div class="GruposForm">
+        <div class="form-text mb-1">
+            <strong>Datos principales</strong>
+        </div>
+        <div class="row">
+            <div class="col-md-2 mb-3">
+                <label asp-for="Fecha_solicitud" class="col form-label"></label>
+                <input type="date" asp-for="Fecha_solicitud.Date" class="form-control col" disabled />
+                <span asp-validation-for="Fecha_solicitud" class="text-danger"></span>
+            </div>
+            <div class="col-md-4 mb-3">
+                <label asp-for="NombreDiscapacitado" class="col form-label"></label>
+                <input type="text" asp-for="NombreDiscapacitado" class="form-control col" disabled />
+                <span asp-validation-for="NombreDiscapacitado" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="NumeroDocDiscapacitado" class="col form-label"></label>
+                <input type="text" asp-for="NumeroDocDiscapacitado" class="form-control col" disabled />
+                <span asp-validation-for="NumeroDocDiscapacitado" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="ProductoApoyo" class="col form-label"></label>
+                <input type="text" asp-for="ProductoApoyo" class="form-control col" disabled />
+                <span asp-validation-for="ProductoApoyo" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <label asp-for="NombreCuidador" class="col form-label"></label>
+                <input type="text" asp-for="NombreCuidador" class="form-control col" disabled />
+                <span asp-validation-for="NombreCuidador" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="NumeroDocCuidador" class="col form-label"></label>
+                <input type="text" asp-for="NumeroDocCuidador" class="form-control col" disabled />
+                <span asp-validation-for="NumeroDocCuidador" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Parentesco" class="col form-label"></label>
+                <input type="text" asp-for="Parentesco" class="form-control col" disabled />
+                <span asp-validation-for="Parentesco" class="text-danger"></span>
+            </div>
+            <div class="col-md-2 mb-3">
+                <label asp-for="EstadoSolicitud" class="col form-label"></label>
+                <input type="text" asp-for="EstadoSolicitud" class="form-control col" disabled />
+                <span asp-validation-for="EstadoSolicitud" class="text-danger"></span>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-12 mb-3">
+                <label asp-for="Observaciones" class="col form-label"></label>
+                <textarea asp-for="Observaciones" class="form-control col-12" rows="5" disabled></textarea>
+                <span asp-validation-for="Observaciones" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="GruposForm">
+            <div class="form-text mb-1">
+                <strong>Documentos Digitalizados</strong>
+            </div>
+            <div class="row">
+                <div class="col-md-7 mb-3">
+                    <label asp-for="Nombre_Soporte" class="col form-label"></label>
+                    <input type="text" asp-for="Nombre_Soporte" class="form-control col" disabled />
+                    <span asp-validation-for="Nombre_Soporte" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br />
+
+    <button type="submit" class="btn btn-danger btn-sm">Borrar</button>
+    <span>|</span>
+    <a class="btn btn-secondary btn-sm" asp-action="Index">Cancelar</a>
+</form>

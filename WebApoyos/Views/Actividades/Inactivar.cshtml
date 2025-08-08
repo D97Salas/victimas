@@ -1,0 +1,17 @@
+﻿@using WebApoyos.Models.Entities;
+@model Actividad
+
+@{
+    ViewData["Title"] = "Inactivar Actividad";
+}
+
+<h1>Activar / Inactivar Actividad</h1>
+<h3 class="mb-3 eliminaRegistro">Está seguro que desea Activar o Inactivar lo Actividad: <strong>@Model.Descripcion</strong>? </h3>
+
+<form asp-action="InactivarActividad">
+    <input type="hidden" asp-for="Id_Actividad" />
+    <input type="hidden" asp-for="Descripcion" />
+    <input type="hidden" asp-for="Activo" />
+    <button type="submit" class="btn btn-danger btn-sm">Inactivar</button>
+    <a class="btn btn-secondary btn-sm" asp-action="Index">Cancelar</a>
+</form>

@@ -1,0 +1,65 @@
+﻿html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+
+body {
+    /*margin-bottom: 60px;*/
+    background-color: #f7f8fc;
+}
+
+.item1 {
+    grid-area: header;
+    height: 15vh;
+    align-content: center;
+    justify-content: center;
+}
+
+.item2 {
+    grid-area: main;
+    height: 70vh;
+    align-content: center;
+    justify-content: center;
+}
+
+.item3 {
+    grid-area: footer;
+    align-content: center;
+    justify-content: center;
+    height: 15vh;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-areas:
+        'header header header header header header'
+        'main main main main main main'
+        'footer footer footer footer footer footer';
+}
+
+.menuppal, .footerOne {
+    background-color: #e3edfa;
+}
+
+.containerMenu {
+    margin: auto;
+    max-width: 1296px;
+}
+
+.divider:after,
+.divider:before {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #eee;
+}

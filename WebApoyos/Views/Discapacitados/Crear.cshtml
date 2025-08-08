@@ -1,0 +1,302 @@
+﻿@using WebApoyos.Models
+
+@model DiscapacitadoCreacionViewModel
+
+@{
+    ViewData["Title"] = "Crear Registro";
+}
+
+<h1>Crear registro</h1>
+<h5 class="mb-3">
+    Los usuarios que presentan situación de discapacidad se vinculan con los cuidadores a través de las Solicitudes, también pueden tener
+    registros de estas a pesar de no contar con una persona de apoyo.
+</h5>
+
+<form asp-controller="Discapacitados" asp-action="Crear">
+    <div class="GruposForm">
+        <div class="form-text mb-1">
+            <strong>Datos principales</strong>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <label asp-for="Primer_nombre" class="col form-label"></label>
+                <input type="text" asp-for="Primer_nombre" class="form-control col" />
+                <span asp-validation-for="Primer_nombre" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Segundo_nombre" class="col form-label"></label>
+                <input type="text" asp-for="Segundo_nombre" class="form-control col" />
+                <span asp-validation-for="Segundo_nombre" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Primer_apellido" class="col form-label"></label>
+                <input type="text" asp-for="Primer_apellido" class="form-control col" />
+                <span asp-validation-for="Primer_apellido" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Segundo_apellido" class="col form-label"></label>
+                <input type="text" asp-for="Segundo_apellido" class="form-control col" />
+                <span asp-validation-for="Segundo_apellido" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <div>
+                    <label asp-for="Id_tipodocumento" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_tipodocumento" asp-items="Model.TiposDocumentos" class="form-select"></select>
+                    <span asp-validation-for="Id_tipodocumento" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Numero_documento" class="col form-label"></label>
+                <input type="text" asp-for="Numero_documento" class="form-control col" />
+                <span asp-validation-for="Numero_documento" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Fecha_nacimiento" class="col form-label"></label>
+                <input type="date" asp-for="Fecha_nacimiento" class="form-control col" />
+                <span asp-validation-for="Fecha_nacimiento" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div>
+                    <label asp-for="Id_genero" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_genero" asp-items="Model.Generos" class="form-select"></select>
+                    <span asp-validation-for="Id_tipodocumento" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <div>
+                    <label asp-for="Id_etario" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_etario" asp-items="Model.Etarios" class="form-select"></select>
+                    <span asp-validation-for="Id_etario" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div>
+                    <label asp-for="Id_escolaridad" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_escolaridad" asp-items="Model.Escolaridades" class="form-select"></select>
+                    <span asp-validation-for="Id_escolaridad" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div>
+                    <label asp-for="Id_tipodiscapacidad" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_tipodiscapacidad" asp-items="Model.TiposDiscapacidad" class="form-select"></select>
+                    <span asp-validation-for="Id_tipodiscapacidad" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div>
+                    <label asp-for="Id_certificado" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_certificado" asp-items="Model.Certificados" class="form-select"></select>
+                    <span asp-validation-for="Id_certificado" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-12 mb-3">
+                <label asp-for="Diagnostico" class="col form-label"></label>
+                <textarea asp-for="Diagnostico" class="form-control col-12" rows="5"></textarea>
+                <span asp-validation-for="Diagnostico" class="text-danger"></span>
+            </div>
+        </div>
+    <div class="GruposForm">
+        <div class="form-text mb-1">
+            <strong>Datos de ubicación</strong>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <label asp-for="Direccion" class="col form-label"></label>
+                <input type="text" asp-for="Direccion" class="form-control col" />
+                <span asp-validation-for="Direccion" class="text-danger"></span>
+            </div>
+            <div class="col-md-2 mb-3">
+                <label asp-for="Numero_celular" class="col form-label"></label>
+                <input type="text" asp-for="Numero_celular" class="form-control col" />
+                <span asp-validation-for="Numero_celular" class="text-danger"></span>
+            </div>
+            <div class="col-md-2 mb-3">
+                <label asp-for="Numero_fijo" class="col form-label"></label>
+                <input type="text" asp-for="Numero_fijo" class="form-control col" />
+                <span asp-validation-for="Numero_fijo" class="text-danger"></span>
+            </div>
+            <div class="col-md-5 mb-3">
+                <label asp-for="Email" class="col form-label"></label>
+                <input type="email" asp-for="Email" class="form-control col" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+        </div>
+            <div class="row">
+                <div class="col-md-3 mb-3">
+                    <div>
+                        <label asp-for="Id_zona" class="col form-label"></label>
+                    </div>
+                    <div>
+                        <select asp-for="Id_zona" asp-items="Model.Zonas" class="form-select"></select>
+                        <span asp-validation-for="Id_zona" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <div>
+                        <label asp-for="Id_comuna" class="col form-label"></label>
+                    </div>
+                    <div>
+                        <select asp-for="Id_comuna" id="Id_comuna" asp-items="Model.Comunas" class="form-select"></select>
+                        <span asp-validation-for="Id_comuna" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <div>
+                        <label asp-for="Id_barrio" class="col form-label"></label>
+                    </div>
+                    <div>
+                        <select asp-for="Id_barrio" id="Id_barrio" asp-items="Model.Barrios" class="form-select"></select>
+                        <span asp-validation-for="Id_barrio" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <div>
+                        <label asp-for="Id_vereda" class="col form-label"></label>
+                    </div>
+                    <div>
+                        <select asp-for="Id_vereda" asp-items="Model.Veredas" class="form-select"></select>
+                        <span asp-validation-for="Id_vereda" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
+    </div>
+
+    <div class="GruposForm">
+        <div class="form-text mb-1">
+            <strong>Otros datos de caracterización</strong>
+        </div>
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <div>
+                    <label asp-for="Id_eps" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_eps" asp-items="Model.Epss" class="form-select"></select>
+                    <span asp-validation-for="Id_eps" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div>
+                    <label asp-for="Id_regimen" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_regimen" asp-items="Model.Regimenes" class="form-select"></select>
+                    <span asp-validation-for="Id_regimen" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div>
+                    <label asp-for="Id_sisben" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_sisben" asp-items="Model.Sisbens" class="form-select"></select>
+                    <span asp-validation-for="Id_sisben" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <div>
+                    <label asp-for="Id_actividad" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_actividad" asp-items="Model.Actividades" class="form-select"></select>
+                    <span asp-validation-for="Id_actividad" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div>
+                    <label asp-for="Id_enfoquetransversal" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_enfoquetransversal" asp-items="Model.EnfoquesTransversales" class="form-select"></select>
+                    <span asp-validation-for="Id_enfoquetransversal" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div>
+                    <label asp-for="Id_enfoqueetnico" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_enfoqueetnico" asp-items="Model.EnfoquesEtnicos" class="form-select"></select>
+                    <span asp-validation-for="Id_enfoqueetnico" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br />
+
+    <button type="submit" class="btn btn-primary btn-sm">Enviar</button>
+    <a class="btn btn-secondary btn-sm" asp-action="Index">Cancelar</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script type="text/javascript">
+        $(document).ready(
+            function () {
+                $('#Numero_celular').keypress(function (tecla) {
+                    if (tecla.charCode < 48 || tecla.charCode > 57) {
+                        return false;
+                    }
+                });
+            });
+    </script>
+
+    <script type="text/javascript">
+        $(document).ready(
+            function () {
+                $('#Numero_fijo').keypress(function (tecla) {
+                    if (tecla.charCode < 48 || tecla.charCode > 57) {
+                        return false;
+                    }
+                });
+            });
+    </script>
+
+    <script>
+        $('#Id_comuna').change(function () {
+            var Id_comuna = $(this).val();
+            $.ajax({
+                url: '/Discapacitados/GetBarriosList',
+                type: 'GET',
+                data: { Id_comuna: Id_comuna },
+                success: function (data) {
+                    // Llena el campo de selección de barrios
+                    var Id_barrio = $('#Id_barrio');
+                    Id_barrio.empty();
+                    $.each(data, function (index, item) {
+                        Id_barrio.append($('<option>', {
+                            value: item.value,
+                            text: item.text
+                        }));
+                    });
+                }
+            });
+        });
+    </script>
+
+
+}

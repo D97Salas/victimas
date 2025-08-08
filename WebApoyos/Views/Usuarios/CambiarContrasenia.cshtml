@@ -1,0 +1,57 @@
+﻿@model CambioPassWordViewModel
+
+@{
+    ViewData["Title"] = "Cambiar Contraseña";
+}
+
+<h1>Cambiar Contraseña de Usuario</h1>
+<h5 class="mb-3">
+    A través de esta opción Ud. pudede realizar el cambio de su contraseña de Usuario actual, recuerde que debe cumplir con los requisitos mínimos.
+</h5>
+
+<div class="container">
+    <p>* La contraseña debe tener una longitud de <strong>8 caracteres o superior</strong>.</p>
+    <p>* Debe contener al menos una letra mayúscula "<strong>A-Z</strong>".</p>
+    <p>* Debe contener al menos una letra minúscula "<strong>a-z</strong>".</p>
+    <p>* Debe tener al menos un número "<strong>0-9</strong>".</p>
+    <p>* Debe tener al menos un caracter no alfa-numerico "<strong>!, *, ?, $, /, \, etc.</strong>"</p>
+</div>
+
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+<form asp-controller="Usuarios" asp-action="CambiarContrasenia">
+    <div class="GruposForm">
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <label asp-for="ContraseniaActual" class="col form-label"></label>
+                <input type="password" asp-for="ContraseniaActual" class="form-control col" />
+                <span asp-validation-for="ContraseniaActual" class="text-danger"></span>
+            </div>
+        </div>
+    </div>
+    <div class="GruposForm">
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <label asp-for="ContraseniaNueva" class="col form-label"></label>
+                <input type="password" asp-for="ContraseniaNueva" class="form-control col" />
+                <span asp-validation-for="ContraseniaNueva" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <label asp-for="ContraseniaNuevaValidacion" class="col form-label"></label>
+                <input type="password" asp-for="ContraseniaNuevaValidacion" class="form-control col" />
+                <span asp-validation-for="ContraseniaNuevaValidacion" class="text-danger"></span>
+            </div>
+        </div>
+    </div>
+
+    <br />
+
+    <button type="submit" class="btn btn-primary btn-sm">Enviar</button>
+    <a class="btn btn-secondary btn-sm" asp-controller="Home" asp-action="Index">Cancelar</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,155 @@
+﻿@using WebApoyos.Models
+
+@model SolicitudCreacionViewModel
+
+@{
+    ViewData["Title"] = "Crear Solicitud";
+}
+
+<h1>Crear Solicitud</h1>
+<h5 class="mb-3">
+    Las solicitudes permiten llevar el control de las personas que requieren apoyos dada una condición de discapacidad específica
+    y de los diferentes cuidadores relacionados con estas.
+</h5>
+<div class="text-danger">@Html.ValidationMessage("ErrorRegistroDuplicado")</div>
+<form asp-controller="Solicitudes" asp-action="Crear" enctype="multipart/form-data" method="post" id="myForm">
+    <div class="GruposForm">
+        <div class="form-text mb-1">
+            <strong>Datos de Solicitud</strong>
+        </div>
+        <div class="row">
+            <div class="col-xl-2 mb-3">
+                <label asp-for="Fecha_solicitud" class="col form-label"></label>
+                <input type="date" asp-for="Fecha_solicitud" class="form-control col" />
+                <span asp-validation-for="Fecha_solicitud" class="text-danger"></span>
+            </div>
+            <div class="col-xl-4 mb-3">
+                <div>
+                    <label asp-for="Id_discapacitado" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_discapacitado" asp-items="Model.Discapacitados" class="js-example-basic-single form-select" id="Id_discapacitado"></select>
+                    <span asp-validation-for="Id_discapacitado" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-xl-3 mb-3">
+                <label asp-for="NumeroDocDiscapacitado" class="col form-label"></label>
+                <input type="text" asp-for="NumeroDocDiscapacitado" class="form-control col" id="NumeroDocDiscapacitado" disabled />
+                <span asp-validation-for="NumeroDocDiscapacitado" class="text-danger"></span>
+            </div>
+            <div class="col-xl-3 mb-3">
+                <div>
+                    <label asp-for="Id_productoapoyo" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_productoapoyo" asp-items="Model.ProductosApoyo" class="form-select"></select>
+                    <span asp-validation-for="Id_productoapoyo" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-xl-4 mb-3">
+                <div>
+                    <label asp-for="Id_cuidador" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_cuidador" asp-items="Model.Cuidadores" class="js-example-basic-single form-select" id="Id_cuidador"></select>
+                    <span asp-validation-for="Id_cuidador" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-xl-3 mb-3">
+                <label asp-for="NumeroDocCuidador" class="col form-label"></label>
+                <input type="text" asp-for="NumeroDocCuidador" class="form-control col" id="NumeroDocCuidador" disabled />
+                <span asp-validation-for="NumeroDocCuidador" class="text-danger"></span>
+            </div>
+            <div class="col-xl-3 mb-3">
+                <div>
+                    <label asp-for="Id_parentesco" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_parentesco" asp-items="Model.Parentescos" class="form-select"></select>
+                    <span asp-validation-for="Id_parentesco" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-xl-2 mb-3">
+                <div>
+                    <label asp-for="Id_estadosolicitud" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_estadosolicitud" asp-items="Model.EstadosSolicitud" class="form-select"></select>
+                    <span asp-validation-for="Id_estadosolicitud" class="text-danger"></span>
+                </div>
+            </div>
+
+        </div>
+        <div class="row">
+            <div class="col-xl-12 mb-3">
+                <label asp-for="Observaciones" class="col form-label"></label>
+                <textarea asp-for="Observaciones" class="form-control col-12" rows="5"></textarea>
+                <span asp-validation-for="Observaciones" class="text-danger"></span>
+            </div>
+        </div>
+
+        <div class="GruposForm">
+            <div class="form-text mb-1">
+                <strong>Documentos Digitalizados</strong>
+            </div>
+            <div class="row">
+                <div class="col-xl-7 mb-3">
+                    <label class="col form-label">Archivo de Soporte</label>
+                    <input type="file" name="file" class="form-control col" />
+                    <span asp-validation-for="Nombre_Soporte" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br />
+
+    <button type="submit" class="btn btn-primary btn-sm" id="submitButton">Enviar</button>
+    <a class="btn btn-secondary btn-sm" asp-action="Index">Cancelar</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        $('#Id_discapacitado').change(function () {
+            var Id_discapacitado = $(this).val();
+            $.ajax({
+                url: '/Solicitudes/GetNoDocumentoDiscapacitado',
+                type: 'GET',
+                data: { Id_discapacitado: Id_discapacitado },
+                success: function (data) {
+                    // Llena campo NumeroDocDiscapacitado
+                    $("#NumeroDocDiscapacitado").val(data);
+                }
+            });
+        });
+
+        $('#Id_cuidador').change(function () {
+            var Id_cuidador = $(this).val();
+            $.ajax({
+                url: '/Solicitudes/GetNoDocumentoCuidador',
+                type: 'GET',
+                data: { Id_cuidador: Id_cuidador },
+                success: function (data) {
+                    // Llena campo NumeroDocCuidador
+                    $("#NumeroDocCuidador").val(data);
+                }
+            });
+        });
+    </script>
+
+    <script>
+        document.getElementById('myForm').addEventListener('submit', function () {
+            document.getElementById('submitButton').setAttribute('disabled', 'disabled');
+        });
+    </script>
+
+    <script>
+        $(document).ready(function () {
+            $('.js-example-basic-single').select2();
+        });
+    </script>
+}

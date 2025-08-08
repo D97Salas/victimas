@@ -1,0 +1,203 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = WebApoyos
+build_property.RootNamespace = WebApoyos
+build_property.ProjectDir = C:\Users\duvan\Documents\Alcaldia\victimas\sistema-victimas\WebApoyos\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\duvan\Documents\Alcaldia\victimas\sistema-victimas\WebApoyos
+build_property._RazorSourceGeneratorDebug = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Actividades/Borrar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWN0aXZpZGFkZXNcQm9ycmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Actividades/Crear.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWN0aXZpZGFkZXNcQ3JlYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Actividades/Detalles.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWN0aXZpZGFkZXNcRGV0YWxsZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Actividades/Editar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWN0aXZpZGFkZXNcRWRpdGFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Actividades/Inactivar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWN0aXZpZGFkZXNcSW5hY3RpdmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Cuidadores/Borrar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VpZGFkb3Jlc1xCb3JyYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Cuidadores/Crear.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VpZGFkb3Jlc1xDcmVhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Cuidadores/Detalles.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VpZGFkb3Jlc1xEZXRhbGxlcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Cuidadores/Editar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VpZGFkb3Jlc1xFZGl0YXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Cuidadores/Inactivar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VpZGFkb3Jlc1xJbmFjdGl2YXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Cuidadores/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VpZGFkb3Jlc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Discapacitados/Borrar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGlzY2FwYWNpdGFkb3NcQm9ycmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Discapacitados/Crear.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGlzY2FwYWNpdGFkb3NcQ3JlYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Discapacitados/Detalles.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGlzY2FwYWNpdGFkb3NcRGV0YWxsZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Discapacitados/Editar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGlzY2FwYWNpdGFkb3NcRWRpdGFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Discapacitados/Inactivar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGlzY2FwYWNpdGFkb3NcSW5hY3RpdmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Discapacitados/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGlzY2FwYWNpdGFkb3NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Home/NoEncontrado.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxOb0VuY29udHJhZG8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Shared/Inactivar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEluYWN0aXZhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Shared/_Layout2.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Shared/_LinksLogin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MaW5rc0xvZ2luLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Shared/_Paginacion.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9QYWdpbmFjaW9uLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Solicitudes/Borrar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU29saWNpdHVkZXNcQm9ycmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Solicitudes/Crear.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU29saWNpdHVkZXNcQ3JlYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Solicitudes/Detalles.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU29saWNpdHVkZXNcRGV0YWxsZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Solicitudes/Editar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU29saWNpdHVkZXNcRWRpdGFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Solicitudes/Inactivar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU29saWNpdHVkZXNcSW5hY3RpdmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Solicitudes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU29saWNpdHVkZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Usuarios/Borrar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb3NcQm9ycmFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Usuarios/CambiarContrasenia.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb3NcQ2FtYmlhckNvbnRyYXNlbmlhLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Usuarios/CambiarContraseniaConfirmacion.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb3NcQ2FtYmlhckNvbnRyYXNlbmlhQ29uZmlybWFjaW9uLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Usuarios/Crear.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb3NcQ3JlYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Usuarios/Detalles.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb3NcRGV0YWxsZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Usuarios/Editar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb3NcRWRpdGFyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Usuarios/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb3NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Usuarios/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb3NcTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Actividades/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWN0aXZpZGFkZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-fgbf4ybuf7
+
+[C:/Users/duvan/Documents/Alcaldia/victimas/sistema-victimas/WebApoyos/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-9nozsetx9h

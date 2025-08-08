@@ -1,0 +1,152 @@
+﻿@using WebApoyos.Models
+
+@model CuidadorCreacionViewModel
+
+@{
+    ViewData["Title"] = "Crear Cuidador";
+}
+
+<h1>Crear Cuidador</h1>
+<h5 class="mb-3">
+    Los Cuidadores se relacionan con los usuarios que presentan una situacion de necesidad especial o discapacidad y requieren
+    de apoyo y asistencia, en las diferentes Solicites registradas mediante el sistema.
+</h5>
+
+<form asp-controller="Cuidadores" asp-action="Crear">
+    <div class="GruposForm">
+        <div class="form-text mb-1">
+            <strong>Datos principales - Cuidador</strong>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <label asp-for="Primer_nombre" class="col form-label"></label>
+                <input type="text" asp-for="Primer_nombre" class="form-control col" />
+                <span asp-validation-for="Primer_nombre" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Segundo_nombre" class="col form-label"></label>
+                <input type="text" asp-for="Segundo_nombre" class="form-control col" />
+                <span asp-validation-for="Segundo_nombre" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Primer_apellido" class="col form-label"></label>
+                <input type="text" asp-for="Primer_apellido" class="form-control col" />
+                <span asp-validation-for="Primer_apellido" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Segundo_apellido" class="col form-label"></label>
+                <input type="text" asp-for="Segundo_apellido" class="form-control col" />
+                <span asp-validation-for="Segundo_apellido" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <div>
+                    <label asp-for="Id_tipodocumento" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_tipodocumento" asp-items="Model.TiposDocumentos" class="form-select"></select>
+                    <span asp-validation-for="Id_tipodocumento" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Numero_documento" class="col form-label"></label>
+                <input type="text" asp-for="Numero_documento" class="form-control col" />
+                <span asp-validation-for="Numero_documento" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Fecha_nacimiento" class="col form-label"></label>
+                <input type="date" asp-for="Fecha_nacimiento" class="form-control col" />
+                <span asp-validation-for="Fecha_nacimiento" class="text-danger"></span>
+            </div>
+        </div>
+    </div>
+    <div class="GruposForm">
+        <div class="form-text mb-1">
+            <strong>Datos de ubicación - Cuidador</strong>
+        </div>
+        <div class="row">
+            <div class="col-md-3 mb-3">
+                <label asp-for="Numero_celular" class="col form-label"></label>
+                <input type="text" asp-for="Numero_celular" class="form-control col" />
+                <span asp-validation-for="Numero_celular" class="text-danger"></span>
+            </div>
+            <div class="col-md-3 mb-3">
+                <label asp-for="Numero_fijo" class="col form-label"></label>
+                <input type="text" asp-for="Numero_fijo" class="form-control col" />
+                <span asp-validation-for="Numero_fijo" class="text-danger"></span>
+            </div>
+            <div class="col-md-6 mb-3">
+                <label asp-for="Email" class="col form-label"></label>
+                <input type="email" asp-for="Email" class="form-control col" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="GruposForm">
+        <div class="form-text mb-1">
+            <strong>Otros datos de caracterización - Cuidador</strong>
+        </div>
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <div>
+                    <label asp-for="Id_actividad" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_actividad" asp-items="Model.Actividades" class="form-select"></select>
+                    <span asp-validation-for="Id_actividad" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div>
+                    <label asp-for="Id_enfoquetransversal" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_enfoquetransversal" asp-items="Model.EnfoquesTransversales" class="form-select"></select>
+                    <span asp-validation-for="Id_enfoquetransversal" class="text-danger"></span>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div>
+                    <label asp-for="Id_enfoqueetnico" class="col form-label"></label>
+                </div>
+                <div>
+                    <select asp-for="Id_enfoqueetnico" asp-items="Model.EnfoquesEtnicos" class="form-select"></select>
+                    <span asp-validation-for="Id_enfoqueetnico" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+   
+    <br />
+
+    <button type="submit" class="btn btn-primary btn-sm">Enviar</button>
+    <a class="btn btn-secondary btn-sm" asp-action="Index">Cancelar</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+     <script type="text/javascript">
+        $(document).ready(
+            function () {
+                $('#Numero_celular').keypress(function (tecla) {
+                    if (tecla.charCode < 48 || tecla.charCode > 57) {
+                        return false;
+                    }
+                });
+            });
+    </script>
+
+    <script type="text/javascript">
+        $(document).ready(
+            function () {
+                $('#Numero_fijo').keypress(function (tecla) {
+                    if (tecla.charCode < 48 || tecla.charCode > 57) {
+                        return false;
+                    }
+                });
+            });
+    </script> 
+}
